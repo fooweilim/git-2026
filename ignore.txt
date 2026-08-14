@@ -1,0 +1,9 @@
+Local Reponsitory
+Remote Reponsitory
+
+CLONE
+PULL
+PUSH
+FETCH
+
+main.txt
